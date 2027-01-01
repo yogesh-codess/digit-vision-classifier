@@ -51,4 +51,4 @@ An initial engineering smoke run identified a scaling weakness under pixel noise
 
 7 of 7 local tests passed, including real loopback HTTP requests for prediction and invalid input. On the 360-image development holdout, the RBF SVM had 357 correct predictions before abstention and accepted 347 of 360 images. These numbers are specific to this small benchmark and split. Browser drawing performance is not independently verified.
 
-Full measured metrics: [demo_metrics.json](reports/demo_metrics.json). Local runtime versions: [environment.json](reports/environment.json). CI workflow is included but remote CI has not been run yet.
+Full measured metrics: [demo_metrics.json](reports/demo_metrics.json). Local runtime versions: [environment.json](reports/environment.json). [GitHub Actions verification](https://github.com/yogesh-codess/digit-vision-classifier/actions/runs/53084896659): dependency installation, tests and the complete training workflow passed on Python 3.11 and 3.12.
